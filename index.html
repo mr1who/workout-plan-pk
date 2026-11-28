@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Workout Plans</title>
+<style>
+  * { margin: 0; padding: 0; box-sizing: border-box; font-family: Arial, sans-serif; }
+  body { background: #111; color: #fff; }
+
+  header { text-align: center; padding: 40px 20px; background: #000; }
+  header h1 { color: #f4c10f; font-size: 2rem; }
+  header p { color: #bbb; margin-top: 10px; }
+
+  .top-btn {
+    display: inline-block; margin-top: 20px;
+    background: #25D366; color: #fff; padding: 14px 30px;
+    text-decoration: none; font-weight: bold; border-radius: 6px;
+  }
+  .top-btn:hover { background: #128C7E; }
+
+  .plans {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 20px;
+    padding: 40px 20px;
+    max-width: 1100px;
+    margin: 0 auto;
+  }
+
+  .card {
+    background: #1c1c1c;
+    border: 1px solid #333;
+    border-radius: 10px;
+    padding: 25px;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+  }
+  .card h2 { color: #f4c10f; margin-bottom: 8px; font-size: 1.25rem; }
+  .card .tag {
+    display: inline-block;
+    background: #2a2a2a;
+    color: #f4c10f;
+    font-size: 0.8rem;
+    padding: 4px 12px;
+    border-radius: 20px;
+    margin-bottom: 12px;
+  }
+  .card p { color: #ccc; font-size: 0.95rem; margin-bottom: 12px; }
+
+  .price {
+    font-size: 1.6rem;
+    font-weight: bold;
+    color: #fff;
+    margin-bottom: 18px;
+  }
+  .price span {
+    font-size: 0.9rem;
+    color: #888;
+    font-weight: normal;
+  }
+
+  .card .btn {
+    display: block;
+    background: #25D366;
+    color: #fff;
+    padding: 12px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 6px;
+    margin-top: auto;
+  }
+  .card .btn:hover { background: #128C7E; }
+
+  .bottom { text-align: center; padding: 40px 20px; background: #000; }
+  .bottom p { color: #bbb; margin-bottom: 20px; }
+
+  footer { text-align: center; padding: 20px; color: #666; font-size: 0.85rem; }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>WORKOUT PLANS</h1>
+  <p>Choose the plan that fits you. Message on WhatsApp to get it.</p>
+  <a href="https://wa.me/923098639924" class="top-btn">💬 Chat on WhatsApp</a>
+</header>
+
+<section class="plans">
+
+  <div class="card">
+    <span class="tag">7 Days</span>
+    <h2>🔥 Fat Loss Plan</h2>
+    <p>For burning fat and getting lean. Cardio + full body circuits.</p>
+    <div class="price">Rs 1,500 <span>/ plan</span></div>
+    <a href="https://wa.me/923001234567" class="btn">Get Plan on WhatsApp</a>
+  </div>
+
+  <div class="card">
+    <span class="tag">7 Days</span>
+    <h2>💪 Muscle Gain Plan</h2>
+    <p>For building size and strength. Push, pull, and legs split.</p>
+    <div class="price">Rs 2,000 <span>/ plan</span></div>
+    <a href="https://wa.me/923001234567" class="btn">Get Plan on WhatsApp</a>
+  </div>
+
+  <div class="card">
+    <span class="tag">No Gym</span>
+    <h2>🏠 Home Workout Plan</h2>
+    <p>No equipment needed. Bodyweight workouts for home.</p>
+    <div class="price">Rs 1,000 <span>/ plan</span></div>
+    <a href="https://wa.me/923001234567" class="btn">Get Plan on WhatsApp</a>
+  </div>
+
+  <div class="card">
+    <span class="tag">Beginner</span>
+    <h2>🏋️ Beginner Gym Plan</h2>
+    <p>First time in the gym? Start safe and simple.</p>
+    <div class="price">Rs 1,200 <span>/ plan</span></div>
+    <a href="https://wa.me/923248639924" class="btn">Get Plan on WhatsApp</a>
+  </div>
+
+</section>
+
+<section class="bottom">
+  <p>Want a custom plan made just for you?</p>
+  <a href="https://wa.me/923001234567" class="top-btn">💬 Ask on WhatsApp</a>
+</section>
+
+<footer>
+  © 2026 Workout Plans
+</footer>
+
+</body>
+</html>
